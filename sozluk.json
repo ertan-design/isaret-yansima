@@ -1,0 +1,17 @@
+{
+ "sema": "gpt.isaret-yansima.v1",
+ "ad": "GPT İşaret Yansıması",
+ "not": "Bu bir GPT işaret protokolüdür; Türk İşaret Dili (TİD) değildir. Öğretmez, yalnız yansıtır: el hareketi görülür, karşılığı söylenir ve olay olarak yayılır.",
+ "dil": "tr-TR",
+ "isaretler": [
+  {"kod": "Open_Palm", "soz": "Merhaba", "olay": "selam", "el": "Açık avuç"},
+  {"kod": "Closed_Fist", "soz": "Dur", "olay": "dur", "el": "Yumruk"},
+  {"kod": "Pointing_Up", "soz": "Bak", "olay": "dikkat", "el": "İşaret parmağı yukarı"},
+  {"kod": "Thumb_Up", "soz": "Evet", "olay": "onay", "el": "Başparmak yukarı"},
+  {"kod": "Thumb_Down", "soz": "Hayır", "olay": "ret", "el": "Başparmak aşağı"},
+  {"kod": "Victory", "soz": "İki", "olay": "iki", "el": "İki parmak"},
+  {"kod": "ILoveYou", "soz": "Seni seviyorum", "olay": "sevgi", "el": "Başparmak, işaret ve serçe açık"}
+ ],
+ "olay_bicimi": {"tur": "isaret", "kod": "Open_Palm", "soz": "Merhaba", "olay": "selam", "guven": 0.0, "zaman": "ISO-8601"},
+ "kural": ["Kamera görüntüsü cihazdan çıkmaz, kaydedilmez.", "Aynı işaret 1,2 sn içinde tekrar yansıtılmaz.", "Güven 0,6 altındaysa yansıtılmaz."]
+}

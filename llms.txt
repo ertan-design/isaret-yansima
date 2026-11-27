@@ -1,0 +1,11 @@
+# İşaret Yansıması
+
+> El hareketini tarayıcıda görür, Türkçe sözü ekrana yazar ve seslendirir, GPT'lere olay olarak yayar. Öğretmez; yalnız yansıtır. Bu bir GPT işaret protokolüdür, Türk İşaret Dili değildir. Kamera görüntüsü cihazdan çıkmaz.
+
+Olay biçimi: {"tur":"isaret","kod":"Open_Palm","soz":"Merhaba","olay":"selam","guven":0.93,"kaynak":"kamera","zaman":"..."}. Sayfa bunu window üzerinde "gpt-isaret" olayı ve üst pencereye postMessage olarak yayar. Programla yansıtmak için: window.ISARET_YANSIMA.yansit("Thumb_Up").
+
+## Veri
+- [sozluk.json](sozluk.json): 7 işaret, Türkçe söz, olay adı, kurallar
+
+## Sayfa
+- [index.html](index.html): kamera ya da dokunma ile yansıtma
